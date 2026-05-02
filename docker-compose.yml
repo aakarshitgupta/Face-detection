@@ -20,7 +20,7 @@ services:
       context: ./backend
     environment:
       DATABASE_URL: postgresql+asyncpg://face_stream:face_stream_password@db:5432/face_stream
-      CORS_ORIGINS: http://localhost:3000
+      CORS_ORIGINS: http://localhost:3000,https://face-detection-ten-beta.vercel.app
       MAX_FRAME_BYTES: 2500000
     ports:
       - "8000:8000"
@@ -41,4 +41,3 @@ services:
 
 volumes:
   postgres_data:
-

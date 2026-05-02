@@ -17,11 +17,37 @@ docker compose up --build
 
 Open:
 
+- Deployed frontend: https://face-detection-ten-beta.vercel.app/
 - Frontend: http://localhost:3000
 - Backend health: http://localhost:8000/health
 - API docs: http://localhost:8000/docs
 
 The frontend asks for camera permission, sends JPEG frames to the backend, displays the annotated stream, and polls ROI history.
+
+## Deployment
+
+Live frontend:
+
+```text
+https://face-detection-ten-beta.vercel.app/
+```
+
+For a split free deployment, host the React app on Vercel and the FastAPI backend on a WebSocket-capable service such as Render. Configure the frontend environment variables in Vercel:
+
+```text
+VITE_API_BASE_URL=https://your-backend-host.example.com
+VITE_WS_BASE_URL=wss://your-backend-host.example.com
+```
+
+Configure the backend environment:
+
+```text
+DATABASE_URL=postgresql+asyncpg://...
+CORS_ORIGINS=https://face-detection-ten-beta.vercel.app
+MAX_FRAME_BYTES=2500000
+```
+
+After changing the backend URL, redeploy the Vercel project so the browser bundle points at the correct API and WebSocket host.
 
 ## API Contract
 
@@ -144,4 +170,3 @@ npm run dev
 ## AI Collaboration Attestation
 
 This project was generated with assistance from OpenAI Codex. Codex was used to scaffold the FastAPI backend, React frontend, Docker configuration, tests, documentation, and architecture diagram. Design decisions and implementation were kept deliberately pragmatic for the assignment constraints, especially the no-OpenCV requirement.
-

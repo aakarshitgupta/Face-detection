@@ -667,3 +667,1125 @@ INFO:     connection open
 INFO:     ('127.0.0.1', 61795) - "WebSocket /ws/stream" [accepted]
 INFO:     connection open
 INFO:     127.0.0.1:54320 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     ('127.0.0.1', 51128) - "WebSocket /ws/ingest" [accepted]
+INFO:     127.0.0.1:57604 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     ('127.0.0.1', 60717) - "WebSocket /ws/stream" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 62530) - "WebSocket /ws/ingest" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:62142 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61226 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50122 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 53329) - "WebSocket /ws/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:58235 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59311 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50060 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64981 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65346 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 63721) - "WebSocket /ws/ingest" [accepted]
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:51325 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57604 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 62127) - "WebSocket /ws/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:62142 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61226 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50122 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58235 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59311 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50060 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64981 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65346 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51325 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57604 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61226 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50122 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64981 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57604 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57604 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64981 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64981 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64981 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64981 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64981 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64981 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64981 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64981 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64981 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 243, in run_asgi
+    result = await self.app(self.scope, self.asgi_receive, self.asgi_send)  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\middleware\errors.py", line 152, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\middleware\cors.py", line 77, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 715, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 735, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 362, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 95, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 93, in app
+    await func(session)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\fastapi\routing.py", line 383, in app
+    await dependant.call(**solved_result.values)
+  File "C:\Users\Akarshit Gupta\Documents\New project\backend\app\main.py", line 98, in ingest_feed
+    await manager.broadcast(stream_frame)
+  File "C:\Users\Akarshit Gupta\Documents\New project\backend\app\connection_manager.py", line 22, in broadcast
+    await websocket.send_text(payload)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\websockets.py", line 165, in send_text
+    await self.send({"type": "websocket.send", "text": data})
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\websockets.py", line 85, in send
+    await self._send(message)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 39, in sender
+    await send(message)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 331, in asgi_send
+    await self.send(data)  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 630, in send
+    await self.write_frame(True, opcode, data)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 1184, in write_frame
+    await self.drain()
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 1167, in drain
+    await self._drain()
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 328, in _drain
+    await self._drain_helper()
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 308, in _drain_helper
+    assert waiter is None or waiter.cancelled()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+INFO:     connection closed
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 243, in run_asgi
+    result = await self.app(self.scope, self.asgi_receive, self.asgi_send)  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\middleware\errors.py", line 152, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\middleware\cors.py", line 77, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 715, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 735, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 362, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 95, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 93, in app
+    await func(session)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\fastapi\routing.py", line 383, in app
+    await dependant.call(**solved_result.values)
+  File "C:\Users\Akarshit Gupta\Documents\New project\backend\app\main.py", line 98, in ingest_feed
+    await manager.broadcast(stream_frame)
+  File "C:\Users\Akarshit Gupta\Documents\New project\backend\app\connection_manager.py", line 22, in broadcast
+    await websocket.send_text(payload)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\websockets.py", line 165, in send_text
+    await self.send({"type": "websocket.send", "text": data})
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\websockets.py", line 85, in send
+    await self._send(message)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 39, in sender
+    await send(message)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 331, in asgi_send
+    await self.send(data)  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 630, in send
+    await self.write_frame(True, opcode, data)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 1184, in write_frame
+    await self.drain()
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 1167, in drain
+    await self._drain()
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 328, in _drain
+    await self._drain_helper()
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 308, in _drain_helper
+    assert waiter is None or waiter.cancelled()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 243, in run_asgi
+    result = await self.app(self.scope, self.asgi_receive, self.asgi_send)  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\middleware\errors.py", line 152, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\middleware\cors.py", line 77, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 715, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 735, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 362, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 95, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 93, in app
+    await func(session)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\fastapi\routing.py", line 383, in app
+    await dependant.call(**solved_result.values)
+  File "C:\Users\Akarshit Gupta\Documents\New project\backend\app\main.py", line 98, in ingest_feed
+    await manager.broadcast(stream_frame)
+  File "C:\Users\Akarshit Gupta\Documents\New project\backend\app\connection_manager.py", line 22, in broadcast
+    await websocket.send_text(payload)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\websockets.py", line 165, in send_text
+    await self.send({"type": "websocket.send", "text": data})
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\websockets.py", line 85, in send
+    await self._send(message)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 39, in sender
+    await send(message)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 331, in asgi_send
+    await self.send(data)  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 630, in send
+    await self.write_frame(True, opcode, data)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 1184, in write_frame
+    await self.drain()
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 1167, in drain
+    await self._drain()
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 328, in _drain
+    await self._drain_helper()
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 308, in _drain_helper
+    assert waiter is None or waiter.cancelled()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+INFO:     connection closed
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 243, in run_asgi
+    result = await self.app(self.scope, self.asgi_receive, self.asgi_send)  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\middleware\errors.py", line 152, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\middleware\cors.py", line 77, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 715, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 735, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 362, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 95, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\routing.py", line 93, in app
+    await func(session)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\fastapi\routing.py", line 383, in app
+    await dependant.call(**solved_result.values)
+  File "C:\Users\Akarshit Gupta\Documents\New project\backend\app\main.py", line 98, in ingest_feed
+    await manager.broadcast(stream_frame)
+  File "C:\Users\Akarshit Gupta\Documents\New project\backend\app\connection_manager.py", line 22, in broadcast
+    await websocket.send_text(payload)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\websockets.py", line 165, in send_text
+    await self.send({"type": "websocket.send", "text": data})
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\websockets.py", line 85, in send
+    await self._send(message)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\starlette\_exception_handler.py", line 39, in sender
+    await send(message)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 331, in asgi_send
+    await self.send(data)  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 630, in send
+    await self.write_frame(True, opcode, data)
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 1184, in write_frame
+    await self.drain()
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 1167, in drain
+    await self._drain()
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 328, in _drain
+    await self._drain_helper()
+  File "C:\Users\Akarshit Gupta\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\websockets\legacy\protocol.py", line 308, in _drain_helper
+    assert waiter is None or waiter.cancelled()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+INFO:     connection closed
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 54091) - "WebSocket /ws/ingest" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 53422) - "WebSocket /ws/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64188 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59394 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56989 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61857 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53303 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61386 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65404 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64969 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60911 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64352 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50603 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55663 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65094 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54881 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60896 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57621 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50168 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56515 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52215 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50378 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54329 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54329 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54329 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54329 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54329 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54329 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59810 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55415 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61618 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64170 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 64518) - "WebSocket /ws/ingest" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 64326) - "WebSocket /ws/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 65172) - "WebSocket /ws/ingest" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 59999) - "WebSocket /ws/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52264 - "GET /api/rois?limit=20 HTTP/1.1" 200 OK
